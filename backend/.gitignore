@@ -1,0 +1,12 @@
+# Backend specific ignores
+.env
+temp/
+work/
+uploads/
+*.log
+
+# Simulation outputs
+*.vcd
+*.lxt
+*.vvp
+*.out

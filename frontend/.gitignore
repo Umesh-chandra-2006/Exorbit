@@ -1,0 +1,10 @@
+# Frontend specific ignores
+.env
+dist/
+build/
+
+# Vite specific
+.vite/
+
+# Testing
+coverage/
