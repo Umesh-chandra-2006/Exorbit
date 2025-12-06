@@ -1,4 +1,4 @@
-# Laude ke Bal — MVP (MERN-style + Icarus Verilog)
+# Exorbit — MVP (MERN-style + Icarus Verilog)
 
 MVP: synchronous compile+run of Verilog (Icarus) via a Node/Express API and a minimal React UI.
 
